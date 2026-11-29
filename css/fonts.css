@@ -1,0 +1,15 @@
+/* Locally hosted variable fonts. Licences and provenance: /assets/fonts/README.md. */
+@font-face {
+  font-family: 'Funnel Display';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/assets/fonts/funnel-display-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/assets/fonts/host-grotesk-latin-wght-normal.woff2') format('woff2');
+}

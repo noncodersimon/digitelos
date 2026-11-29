@@ -25,7 +25,7 @@ original copy deck and design notes in `docs/` are historical background.
 No install or build step is required. Root-absolute paths need an HTTP server:
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 3000
 ```
 
 Open the server in a browser. Check JavaScript syntax with:
@@ -42,8 +42,10 @@ The contact form does not send email itself or store enquiries on the website.
 The sharing image can be reproduced by serving `docs/social-card.html` in Chromium
 at a viewport of 1200 × 630 and saving a screenshot to
 `assets/graphics/og-company.png`. Wait for images and fonts before capturing.
-Google Fonts requires access to fonts.googleapis.com and fonts.gstatic.com;
-normal system font fallbacks are provided.
+Typography uses locally hosted Funnel Display and Host Grotesk variable WOFF2
+fonts. No third-party font requests are needed. Licences, versions and checksums
+are recorded in `assets/fonts/README.md`. Headings use Funnel Display 600 with
+-0.02em tracking; body text uses Host Grotesk at 17px/1.5 and a maximum 75ch measure.
 
 ## Deployment
 

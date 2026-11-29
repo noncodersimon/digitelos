@@ -46,6 +46,20 @@ historical context; do not restore their older positioning or wording.
 - Update titles, descriptions, Open Graph tags, canonical URLs and sitemap
   when changing public pages. The social image is `og-company.png`.
 
+## Typography
+
+- Only Funnel Display and Host Grotesk, hosted locally in `assets/fonts/`.
+- Headings: Funnel Display, weight 600, letter-spacing -0.02em. No italic words.
+- Body: Host Grotesk, 17px, line-height 1.5, maximum 75ch reading measure.
+- Use `font-variant-numeric: tabular-nums`, never monospace for numbers or labels.
+- No uppercase labels above headings, leading-zero section numbering, middle
+  dots between metadata or arrows after links. The ordered consulting workflow
+  retains its plain 1-4 sequence.
+- Never add Google Fonts links or external font requests. Update the HTML social
+  card and render its PNG when typography changes.
+- Do not use Inter, Geist, Roboto, Arial, Space Grotesk, Sora, Instrument Serif,
+  Fraunces, Bricolage Grotesque, Newsreader or system-ui in site styles.
+
 ## Structure
 
 Main navigation: Products / Consulting / About / Contact. Logo links home.
@@ -62,7 +76,7 @@ location. Slapton may appear only in relevant client project descriptions.
 
 ## Local checks
 
-From the repository root: `python3 -m http.server 8000`.
+From the repository root: `python3 -m http.server 3000`.
 Check `node --check js/main.js`, page and asset responses, the services redirect,
 mobile navigation, both themes, contact composition and animation sound opt-in.
 Do not send email during testing. No application dependency installation is

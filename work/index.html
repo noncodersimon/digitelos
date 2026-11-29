@@ -22,9 +22,9 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://digitelos.co.uk/work/">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@1,9..144,430&display=swap">
+  <link rel="preload" href="/assets/fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css">
   <link rel="stylesheet" href="/css/main.css">
 
   <script>
@@ -101,8 +101,7 @@
 
   <main id="main">
     <section class="page-hero">
-      <p class="eyebrow">Selected work</p>
-      <h1>Practical needs.<br><em class="accent-serif">Considered responses.</em></h1>
+      <h1>Practical needs.<br>Considered responses.</h1>
       <p class="lede">A selection of software and community projects, each shaped by the people who use it.</p>
     </section>
     <section class="section projects">
@@ -110,21 +109,21 @@
         <figure class="project-figure">
           <img src="/assets/graphics/work/parish-rota.webp" alt="The Kingsbridge communion and readings rota, searchable by name" width="1147" height="786" loading="lazy">
         </figure>
-        <div class="project-body"><p class="eyebrow">Volunteer coordination</p><h2>Totnes &amp; Kingsbridge parishes</h2><p>Three churches needed a shared place for information and volunteer rotas. The project combines a website with interactive scheduling that coordinators can manage themselves.</p><p>The searchable rota helps volunteers find their duties, alongside Mass times, newsletters and parish information.</p><a class="text-link" href="https://totneskingsbridgerc.uk">Visit the parish website <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+        <div class="project-body"><h2>Totnes &amp; Kingsbridge parishes</h2><p>Three churches needed a shared place for information and volunteer rotas. The project combines a website with interactive scheduling that coordinators can manage themselves.</p><p>The searchable rota helps volunteers find their duties, alongside Mass times, newsletters and parish information.</p><a class="text-link" href="https://totneskingsbridgerc.uk">Visit the parish website</a></div>
       </article>
       <article id="save-our-shoreline" class="project project-flip reveal">
         <figure class="project-figure">
           <img src="/assets/graphics/work/sos-front.webp" alt="Save our Shoreline website homepage - Saving Slapton Sands, Slapton Ley and Start Bay" width="1231" height="828" loading="lazy">
           <img class="shot-secondary" src="/assets/graphics/work/sos-panels.webp" alt="The How-you-can-help section: spreading the word, writing to the MP, and funding the expert study" width="1244" height="820" loading="lazy">
         </figure>
-        <div class="project-body"><p class="eyebrow">Community communications</p><h2>Save our Shoreline</h2><p>A website rebuild for the coastal charity in Slapton, Devon, bringing news, campaigns and donations together.</p><p>An editor the committee can use gives the organisation a practical way to keep its community informed.</p></div>
+        <div class="project-body"><h2>Save our Shoreline</h2><p>A website rebuild for the coastal charity in Slapton, Devon, bringing news, campaigns and donations together.</p><p>An editor the committee can use gives the organisation a practical way to keep its community informed.</p></div>
       </article>
       <article id="spirit" class="project reveal">
         <figure class="project-figure">
           <img src="/assets/graphics/work/spirit-front.webp" alt="SpiritBible showing Isaiah 53 with a search box and scrolling book and chapter navigation" width="1165" height="595" loading="lazy">
           <img class="shot-secondary" src="/assets/graphics/work/spirit-note.webp" alt="A study note on Genesis 3:15 opened over the passage text" width="706" height="507" loading="lazy">
         </figure>
-        <div class="project-body"><p class="eyebrow">Reading &amp; study</p><h2>Spirit</h2><p>An application for reading, searching and exploring the Bible, with book and chapter navigation and study notes alongside the text.</p><p>Designed to make moving between a passage and its supporting notes straightforward.</p><a class="text-link" href="https://spirit.digitelos.co.uk">Explore Spirit <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+        <div class="project-body"><h2>Spirit</h2><p>An application for reading, searching and exploring the Bible, with book and chapter navigation and study notes alongside the text.</p><p>Designed to make moving between a passage and its supporting notes straightforward.</p><a class="text-link" href="https://spirit.digitelos.co.uk">Explore Spirit</a></div>
       </article>
     </section>
     <section class="section archive-links reveal" aria-labelledby="software-links">
@@ -148,9 +147,9 @@
         <span class="brand-name">Digitelos</span>
       </a>
       <div class="footer-meta">
-        <p>Software &amp; IT consulting · Devon</p>
-        <p><a href="/products/">Products</a> · <a href="/consulting/">Consulting</a> · <a href="/work/">Selected work</a></p>
-        <p><a href="mailto:info@digitelos.co.uk">info@digitelos.co.uk</a> · <a class="footer-phone" href="tel:+447850106473">+44 (0)7850 106 473</a> · <a href="/privacy/">Privacy</a></p>
+        <p>Software &amp; IT consulting, based in Devon</p>
+        <p class="footer-links"><a href="/products/">Products</a><a href="/consulting/">Consulting</a><a href="/work/">Selected work</a></p>
+        <p class="footer-links"><a href="mailto:info@digitelos.co.uk">info@digitelos.co.uk</a><a class="footer-phone" href="tel:+447850106473">+44 (0)7850 106 473</a><a href="/privacy/">Privacy</a></p>
         <p>&copy; <span data-year>2026</span> Digitelos</p>
       </div>
     </div>
